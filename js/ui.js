@@ -10,6 +10,6 @@ if(h&&matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:
 }
 
 if(matchMedia('(hover:hover)').matches){
- document.querySelectorAll('.p-card').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+ document.querySelectorAll('.p-card,.x-card').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
 }
 })();

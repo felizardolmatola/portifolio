@@ -16,7 +16,7 @@ A single-page personal portfolio built with plain HTML, CSS and JavaScript, with
 
 ## Features
 
-- Sections for home, about, technologies, projects and contact, switched through hash-based navigation
+- Sections for home, about, technologies, experience, projects and contact, switched through hash-based navigation
 - Typewriter intro with a staged build animation, and a 3D tilt effect on the headline that follows the pointer
 - Portuguese and English language toggle
 - Contact card with local time, current weather (Open-Meteo API), availability status and an embedded OpenStreetMap map

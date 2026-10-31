@@ -59,7 +59,7 @@
  }
 
  /* ---- o resto da página constrói-se ao fazer scroll ---- */
- const lower=['.a-right h2','.a-left p','.a-left h3','.a-left .chips','.t-left h2','.skills','.cat','.projects h2','.p-card'].join(',');
+ const lower=['.a-right h2','.a-left p','.a-left h3','.a-left .chips','.t-left h2','.skills','.cat','.projects h2','.p-card','.exp h2','.x-card'].join(',');
  if('IntersectionObserver' in window){
   const io=new IntersectionObserver(es=>{
    let k=0;

@@ -2,6 +2,11 @@
  const toggle=document.getElementById('langToggle');
  if(!toggle)return;
  const dict={
+ "Experiência":"Experience","Engenheiro de software":"Software Engineer","Especialista em TI":"IT Specialist","Designer da web":"Web Designer","Desenvolvedor web":"Web Developer","Aprendiz":"Apprentice",
+ "out. 2026 — Presente":"Oct 2026 — Present","jan. 2026 — Presente":"Jan 2026 — Present","mar. 2024 — Presente":"Mar 2024 — Present","out. 2026":"Oct 2026",
+ "Moçambique · Remoto":"Mozambique · Remote","Moçambique · No local":"Mozambique · On-site",
+ "Desenvolvimento full stack":"Full stack development","Design de software":"Software design","Sistemas de informação computacionais":"Computer information systems","Infraestrutura de tecnologia da informação":"Information technology infrastructure","Consultoria de design":"Design consulting","Tecnologias da web":"Web technologies",
+ "Trabalhei freelance para desenvolvimento de interface responsiva e dinâmica.":"Worked freelance on responsive, dynamic interface development.",
  "Menu":"Menu","Início":"Home","Sobre":"About","Tecnologias":"Technologies","Projetos":"Projects","Contacto":"Contact",
  "Desenvolvedor":"Developer","Full-stack":"Full-stack",
  "Transformo regras de negócio em soluções reais e funcionais.":"I turn business rules into real, functional solutions.",

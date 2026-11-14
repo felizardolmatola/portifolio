@@ -97,7 +97,7 @@ The site is static and can be published with GitHub Pages:
 - Translations (Portuguese to English): the dictionary at the top of `js/i18n.js`
 - Colors, typography and layout: `css/style.css`
 - Location, timezone and availability hours: the configuration block at the top of `js/contact.js`
-- CV: add a PDF named `Felizardo-Matola-CV.pdf` to `assets/cv/`
+- CV: `assets/cv/` holds `Felizardo-Matola-CV-PT.pdf` and `Felizardo-Matola-CV-EN.pdf`; the download button picks one based on the page language
 
 ## License
 

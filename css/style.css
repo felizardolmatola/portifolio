@@ -608,3 +608,11 @@ section, main, .pg { min-width: 0; }
 @media (max-width:900px){.p-card.feat{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:720px){.p-tech li{font-size:.76rem}.p-link{width:100%;justify-content:center;min-height:46px}}
 @media (prefers-reduced-motion:reduce){.p-shot img,.p-tech li,.p-link{transition:none}.p-card.feat:hover .p-shot img{transform:none}}
+
+/* ---- serviços ---- */
+.s-list{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:0}
+.s-list li{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-top:1px solid #e6e6e6;font-size:.95rem;line-height:1.45;font-weight:500}
+.s-list li::before{content:"→";flex:none;font-weight:800}
+.services .p-desc{max-width:none}
+.s-cta{margin-top:clamp(24px,4vh,40px)}
+@media (max-width:720px){.s-cta .p-link{width:100%}}

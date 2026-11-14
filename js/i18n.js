@@ -22,7 +22,33 @@
  "Tem um projeto em mente? Fale comigo por um dos canais abaixo.":"Have a project in mind? Contact me through one of the channels below.",
  "Hora local · Beira":"Local time · Beira","Clima agora":"Current weather","Copiar":"Copy","Enviar mensagem":"Send message","Enviar email":"Send email",
  "Fora do horário":"Currently unavailable","Bom dia":"Good morning","Boa tarde":"Good afternoon","Boa noite":"Good evening",
- "Copiar Email":"Copy email","Copiar WhatsApp":"Copy WhatsApp"
+ "Copiar Email":"Copy email","Copiar WhatsApp":"Copy WhatsApp",
+ "Serviços":"Services",
+ "Pedir orçamento":"Request a quote",
+ "Desenvolvimento de software":"Software development",
+ "Aplicações à medida, do front-end ao back-end, para resolver problemas reais do seu negócio.":"Custom applications, from front-end to back-end, built to solve real business problems.",
+ "Aplicações web completas":"Complete web applications",
+ "APIs e integrações com serviços externos":"APIs and third-party integrations",
+ "Back-end e bases de dados (SQL, PostgreSQL, Supabase)":"Back-end and databases (SQL, PostgreSQL, Supabase)",
+ "Painéis de administração":"Admin dashboards",
+ "Autenticação e segurança":"Authentication and security",
+ "Automatização de processos":"Process automation",
+ "Desenvolvimento de sites":"Website development",
+ "Sites rápidos, responsivos e fáceis de gerir, pensados para atrair e converter clientes.":"Fast, responsive, easy-to-manage websites designed to attract and convert customers.",
+ "Sites institucionais e portfólios":"Corporate websites and portfolios",
+ "Lojas online (e-commerce)":"Online stores (e-commerce)",
+ "Páginas de aterragem (landing pages)":"Landing pages",
+ "Sistemas de reservas e marcações":"Booking and appointment systems",
+ "Design UI/UX no Figma":"UI/UX design in Figma",
+ "Manutenção e melhorias contínuas":"Ongoing maintenance and improvements",
+ "Modelos de negócios":"Business models",
+ "Ajudo a transformar uma ideia num produto digital: da validação à estrutura do negócio.":"I help turn an idea into a digital product: from validation to business structure.",
+ "Análise das necessidades do negócio":"Business needs analysis",
+ "Validação de ideias e MVP":"Idea validation and MVP",
+ "Plataformas e marketplaces":"Platforms and marketplaces",
+ "Vendas online e modelos de subscrição":"Online sales and subscription models",
+ "Mapeamento e digitalização de processos":"Process mapping and digitalization",
+ "Estratégia de lançamento digital":"Digital launch strategy"
  };
  const nodes=[];
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
@@ -39,6 +65,8 @@
    toggle.setAttribute('aria-label',lang==='pt'?'Switch language to English':'Mudar idioma para português');
    toggle.title=lang==='pt'?'Português / English':'English / Português';
    document.querySelectorAll('.c-copy').forEach(b=>{if(!b.classList.contains('ok'))b.textContent=lang==='en'?'Copy':'Copiar'});
+   const cv=document.getElementById('cvBtn');
+   if(cv){const f='Felizardo-Matola-CV-'+(lang==='en'?'EN':'PT')+'.pdf';cv.setAttribute('href','assets/cv/'+f);cv.setAttribute('download',f)}
    window.portfolioLang=lang;
    window.dispatchEvent(new CustomEvent('portfolio-language-change',{detail:{lang}}));
  }
